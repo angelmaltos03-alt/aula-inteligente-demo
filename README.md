@@ -22,3 +22,9 @@ URL esperada: https://angelmaltos03-alt.github.io/aula-inteligente-demo/
 
 ## Importante
 Esta es una **demo de interfaz**. Los datos son ficticios. Las acciones de guardar, cargar archivos, tutor IA y currículo no están conectadas a servicios reales. No introduzcas datos personales de estudiantes. La carga de bibliotecas y recursos CDN requiere conexión a internet.
+
+## Design and agent guidance
+
+This demo follows the project-specific UI, motion, mobile, accessibility, and performance standards in [DESIGN.md](DESIGN.md). Agent instructions are in [AGENTS.md](AGENTS.md), with upstream skill references in [.agents/skills/README.md](.agents/skills/README.md).
+
+These are design and development guidelines only; they do not add a runtime dependency or connect the demo to real school data or AI services.
