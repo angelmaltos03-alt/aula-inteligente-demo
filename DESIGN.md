@@ -32,6 +32,14 @@ Suggested tokens:
 }
 ```
 
+### Motion enhancement selected
+
+- The demo uses the framework-free JavaScript API from [Motion](https://github.com/motiondivision/motion) only for brief staggered entrances of the active panel's existing cards and summary metrics.
+- Motion is loaded as an optional, version-pinned ESM dependency from jsDelivr. If the CDN is unavailable, the module fails safely and the existing CSS transitions remain the fallback.
+- Do not use Motion to change application state, grading, navigation logic, form behavior, data, or DOM structure.
+- Do not add Anime.js, Shifty, Ola, Lottie, Konva, Two.js, Remotion, Motion Canvas, Manim, Blender, Lume, TweenJS, or gifenc unless a future, specific product requirement justifies that tool.
+- Keep the reduced-motion preference authoritative; skip programmatic animation when it is enabled.
+
 ## Mobile and responsive behavior
 
 - Include `viewport-fit=cover` when using safe-area insets.
