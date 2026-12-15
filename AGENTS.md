@@ -27,3 +27,8 @@ Read `DESIGN.md` before changing UI, interactions, animations, or responsive beh
 
 - Apply the Emil Kowalski design-engineering guidance selectively: tabular numerals for comparable values, precise short interaction feedback, robust long-text wrapping, and synthetic-data stress tests. Do not add the upstream skills repository as a runtime dependency.
 - For layout changes, test synthetic edge cases: empty/one/large rosters, very long Spanish names and filenames, large or missing values, and 320px viewport. Do not change grading or attendance behavior to make a visual test pass.
+
+
+## Lottie welcome accent
+
+The home-panel welcome animation is decorative only. Keep its JSON local, preserve the static SVG fallback, skip player loading when `prefers-reduced-motion: reduce` is active, and never connect animation state to academic logic.
