@@ -1,11 +1,11 @@
-# AULA INTELIGENTE
-## Aplicación web pública multiplataforma
+# AULA INTELIGENTE DEMO
+## Entorno de comparación independiente
 
-**Aplicación pública:** https://angelmaltos03-alt.github.io/aula-inteligente-web/  
-**Repositorio:** https://github.com/angelmaltos03-alt/aula-inteligente-web  
+**Aplicación pública:** https://angelmaltos03-alt.github.io/aula-inteligente-demo/  
+**Repositorio:** https://github.com/angelmaltos03-alt/aula-inteligente-demo  
 **Repositorio de desarrollo:** https://github.com/angelmaltos03-alt/aula-inteligente
 
-AULA INTELIGENTE es una herramienta docente para organizar actividades, rúbricas, asistencias, entregas, evaluaciones y retroalimentación. Su objetivo es ayudar al docente a revisar evidencias de los estudiantes con criterios explícitos, mantener las ponderaciones institucionales y producir comentarios claros que puedan compartirse con el alumno.
+AULA INTELIGENTE DEMO es una copia de trabajo independiente de la aplicación docente original para organizar actividades, rúbricas, asistencias, entregas, evaluaciones y retroalimentación. Su objetivo es ayudar al docente a revisar evidencias de los estudiantes con criterios explícitos, mantener las ponderaciones institucionales y producir comentarios claros que puedan compartirse con el alumno.
 
 La aplicación pública se ejecuta como sitio estático en **GitHub Pages**. El navegador realiza la lectura de documentos y el procesamiento académico. La versión pública no depende de Render, de un servidor API propio, de claves de OpenAI ni de créditos de inferencia.
 
@@ -409,3 +409,9 @@ Se corrigió la separación entre el catálogo de propuestas pedagógicas y las 
 Ahora los siete productos disponibles incluyen textos válidos para objetivo general, aprendizaje esperado, objetivo específico y habilidades a desarrollar. **Presentación** y **Exposición** cuentan con reglas independientes para instrucciones, entregables y rúbricas. Al cambiar de producto, solo se actualizan los campos vacíos o que conservan la propuesta anterior; las redacciones personalizadas se mantienen. También se puede restablecer el conjunto de propuestas del producto actual.
 
 Se validó programáticamente que los siete productos entregan los cuatro campos pedagógicos y que la generación construye una rúbrica de 50 puntos sin devolver los literales `undefined`, `null` o `indefinido`. La revisión programática no sustituye una prueba visual completa en todos los navegadores.
+
+## Entorno de comparación
+
+Este repositorio contiene una copia de la versión principal del proyecto AULA INTELIGENTE, separada del repositorio original para experimentar con mejoras visuales, interacción, accesibilidad y rendimiento. El repositorio original permanece sin cambios.
+
+Las pautas del rediseño se documentan en [DESIGN.md](DESIGN.md) y [AGENTS.md](AGENTS.md). La interfaz base fue conservada y se aplicó una primera capa de pulido inspirada en las prácticas de diseño de Emil Kowalski.
