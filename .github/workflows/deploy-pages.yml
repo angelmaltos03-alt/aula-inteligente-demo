@@ -1,4 +1,4 @@
-name: Publicar AULA INTELIGENTE en GitHub Pages
+name: Publicar AULA INTELIGENTE DEMO en GitHub Pages
 
 on:
   push:
@@ -34,6 +34,7 @@ jobs:
           cp manifest.webmanifest _site/manifest.webmanifest
           cp app-icon.svg _site/app-icon.svg
           cp sw.js _site/sw.js
+          if [ -d assets ]; then cp -R assets _site/assets; fi
           touch _site/.nojekyll
       - name: Cargar artefacto
         uses: actions/upload-pages-artifact@v3
