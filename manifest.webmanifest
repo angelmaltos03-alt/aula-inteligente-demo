@@ -1,7 +1,7 @@
 {
-  "name": "AULA INTELIGENTE",
-  "short_name": "AULA",
-  "description": "Evaluación docente con reglas transparentes",
+  "name": "AULA INTELIGENTE DEMO",
+  "short_name": "AULA DEMO",
+  "description": "Entorno de comparación de AULA INTELIGENTE",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
