@@ -117,3 +117,11 @@ Expected result: no horizontal page overflow, clipped critical values, overlappe
 - Text-heavy cards and grid/flex children allow long Spanish values to wrap rather than force page-wide overflow.
 - Hover polish is restricted to devices that actually support hover; touch users receive immediate tap feedback.
 - These details must remain disabled or effectively instantaneous under reduced-motion preferences.
+
+
+### Lottie welcome accent
+
+- A small Lottie animation is used only as a decorative accent beside the home-panel introduction.
+- The animation JSON is stored locally in `assets/aula-welcome.json`; the optional, version-pinned Lottie player is dynamically imported only when the element exists and reduced motion is not requested.
+- The static inline SVG remains visible if the player CDN is unavailable, the device is offline, or reduced motion is enabled.
+- Keep the animation compact and non-interactive. Do not use it for grading, attendance, navigation, or status communication.
