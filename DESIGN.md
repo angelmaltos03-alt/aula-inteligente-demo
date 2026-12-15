@@ -96,3 +96,24 @@ Before merging a UI change:
 - [Mobile native](https://aiforui.dev/skills/mobile-native)
 - [Break UI](https://aiforui.dev/skills/break-ui)
 - [Review animations](https://aiforui.dev/skills/review-animations)
+
+
+## Data resilience checks (adapted from `break-ui`)
+
+Run these checks on the demo UI before accepting a visual change. Use synthetic data only:
+- A student or group name with 80–120 characters, accents, hyphens, and multiple surnames.
+- An empty class, one student, and a class with a large roster.
+- Very large grade/attendance counts, decimal values, zero values, and missing optional fields.
+- A very long uploaded filename and a long evidence excerpt with no spaces.
+- Empty activity title/instructions and very long Spanish instructions.
+- Narrow viewport (320px), tablet, desktop, keyboard-only navigation, and mobile keyboard open.
+
+Expected result: no horizontal page overflow, clipped critical values, overlapped buttons, broken focus order, or unreadable grade figures. Tables may scroll within their own wrapper; critical grades and dates must remain fully discoverable. These are manual verification cases, not claims that every case has already been browser-tested.
+
+## UI micro-interactions
+
+- Comparable numeric metrics use tabular numerals to prevent visual jitter.
+- Buttons use a small pressed response (97% scale) and retain a visible focus ring.
+- Text-heavy cards and grid/flex children allow long Spanish values to wrap rather than force page-wide overflow.
+- Hover polish is restricted to devices that actually support hover; touch users receive immediate tap feedback.
+- These details must remain disabled or effectively instantaneous under reduced-motion preferences.
