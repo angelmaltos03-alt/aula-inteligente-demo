@@ -230,6 +230,17 @@ button:disabled{cursor:not-allowed;opacity:.58}
  button:active,.tab:active{transform:none}
 }
 
+
+/* Lottie welcome accent — decorative, compact, and non-blocking */
+.home-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;min-width:0}
+.home-intro-copy{min-width:0;flex:1}
+.home-intro-copy .sub{margin-bottom:16px}
+.welcome-motion{width:126px;height:94px;flex:0 0 126px;display:grid;place-items:center;overflow:hidden;border:1px solid #e6ecf7;border-radius:18px;background:linear-gradient(145deg,#fff,#f3f6ff)}
+.welcome-lottie,.welcome-fallback{display:block;width:100%;height:100%}
+.welcome-lottie svg{width:100%;height:100%}
+@media(max-width:520px){.home-intro{gap:8px}.welcome-motion{width:76px;height:68px;flex-basis:76px;border-radius:13px}.home-intro-copy .sub{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.welcome-lottie *{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -244,7 +255,7 @@ button:disabled{cursor:not-allowed;opacity:.58}
 <button class="tab" data-tab="grades">4 · Calificaciones</button>
 </nav>
 <section id="home" class="panel active">
-<h1>Panel docente</h1><p class="sub">Registra una actividad, importa asistencias y revisa las evidencias con reglas locales, sin API ni créditos.</p>
+<div class="home-intro"><div class="home-intro-copy"><h1>Panel docente</h1><p class="sub">Registra una actividad, importa asistencias y revisa las evidencias con reglas locales, sin API ni créditos.</p></div><div class="welcome-motion" aria-hidden="true"><div id="welcomeLottie" class="welcome-lottie"><svg class="welcome-fallback" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="45" r="25" fill="#4169f5" opacity=".10"/><circle cx="60" cy="45" r="16" fill="none" stroke="#4169f5" stroke-width="3"/><circle cx="60" cy="45" r="5" fill="#4169f5"/><circle cx="25" cy="25" r="4" fill="#8ca7ff"/><circle cx="96" cy="60" r="5" fill="#8ca7ff"/></svg></div></div></div>
 <div class="grid">
 <div class="stat"><strong id="sStudents">0</strong><span>Alumnos</span></div>
 <div class="stat"><strong id="sFiles">0</strong><span>Archivos pendientes</span></div>
@@ -3096,5 +3107,6 @@ if("serviceWorker" in navigator){
 <script src="features.js?v=20261207-pedagogy-undefined-fix"></script>
 <script src="syllabus.js?v=20261206-fourmonth-fast2"></script>
 <script type="module" src="./motion-enhancements.js?v=1"></script>
+<script type="module" src="./lottie-welcome.js?v=1"></script>
 </body>
 </html>
