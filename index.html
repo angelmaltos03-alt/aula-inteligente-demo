@@ -162,7 +162,12 @@ h2{font-size:18px;letter-spacing:-.025em;font-weight:730;color:#1c2a43}
  background:linear-gradient(145deg,#fff 0%,#f7f9ff 100%);
 }
 .stat:after{content:"";position:absolute;right:-20px;top:-30px;width:86px;height:86px;border-radius:50%;background:rgba(75,111,245,.055)}
-.stat strong{font-size:29px;letter-spacing:-.055em;font-weight:780;color:#1d3155;position:relative;z-index:1}
+.stat strong{font-size:29px;letter-spacing:-.055em;font-weight:780;color:#1d3155;position:relative;z-index:1;font-variant-numeric:tabular-nums lining-nums}
+.grid,.fields,.row,.actions,.file-row{min-width:0}
+.stat,.card,.model-card,.notice,.result,.feedback-text,.line,.muted{min-width:0;overflow-wrap:anywhere}
+.stat strong,.pill{font-variant-numeric:tabular-nums lining-nums}
+button:active,.tab:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){button:active,.tab:active{transform:none}}
 .stat span{font-size:12px;font-weight:650;letter-spacing:.01em;color:#78869d}
 button{
  border-radius:10px;font-weight:680;letter-spacing:-.01em;
