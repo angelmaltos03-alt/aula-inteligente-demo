@@ -23,3 +23,7 @@ Read `DESIGN.md` before changing UI, interactions, animations, or responsive beh
 - Review responsive behavior at 320px, tablet, and desktop widths.
 - Check reduced-motion behavior, keyboard navigation, empty states, and long Spanish text.
 - Distinguish code inspection from browser/device verification in the final report.
+
+
+- Apply the Emil Kowalski design-engineering guidance selectively: tabular numerals for comparable values, precise short interaction feedback, robust long-text wrapping, and synthetic-data stress tests. Do not add the upstream skills repository as a runtime dependency.
+- For layout changes, test synthetic edge cases: empty/one/large rosters, very long Spanish names and filenames, large or missing values, and 320px viewport. Do not change grading or attendance behavior to make a visual test pass.
