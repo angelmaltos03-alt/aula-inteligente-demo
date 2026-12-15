@@ -13,7 +13,7 @@ Read `DESIGN.md` before changing UI, interactions, animations, or responsive beh
 - Match the existing code style and edit the smallest necessary surface.
 - Use semantic HTML and accessible labels/focus states.
 - Follow the motion, mobile, performance, and data-resilience standards in `DESIGN.md`.
-- Do not add libraries that duplicate existing functionality. Prefer CSS and browser APIs.
+- Do not add libraries that duplicate existing functionality. Prefer CSS and browser APIs. The user has explicitly approved a selective motion-library enhancement: Motion's framework-free API is the only approved external animation dependency, loaded progressively with a CSS fallback. Do not add the other listed libraries without a concrete feature requirement.
 - Keep external CDN use minimal and provide a graceful fallback when possible.
 - Do not claim that a feature works with a backend unless it is actually connected and tested.
 
