@@ -1,5 +1,5 @@
 const CACHE_NAME="aula-demo-shell-v1";
-const CORE_FILES=["./","./index.html","./features.js","./syllabus.js","./motion-enhancements.js","./ai-worker.js","./manifest.webmanifest","./app-icon.svg","./assets/insunte-torreon-header.jpg"];
+const CORE_FILES=["./","./index.html","./features.js","./syllabus.js","./motion-enhancements.js","./lottie-welcome.js","./assets/aula-welcome.json","./ai-worker.js","./manifest.webmanifest","./app-icon.svg","./assets/insunte-torreon-header.jpg"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE_FILES)).then(()=>self.skipWaiting()));
 });
